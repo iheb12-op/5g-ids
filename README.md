@@ -40,6 +40,3 @@ Chaque modèle est évalué (précision, rappel, F1) sur les attaques connues et
 
 Projet éducatif. Attaques générées uniquement dans un environnement de test isolé.
 
-## Auteur
-
-Anis Boubaker, @TheRealBoubaker
