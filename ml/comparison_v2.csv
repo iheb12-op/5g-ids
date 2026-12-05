@@ -1,0 +1,13 @@
+scenario,modele,precision,recall,f1,fp,n_normal,fn,n_attack
+A_attaques_connues,RandomForest,1.0,1.0,1.0,0,4,0,21
+A_attaques_connues,IsolationForest,0.0,0.0,0.0,0,4,21,21
+A_attaques_connues,Autoencodeur,1.0,1.0,1.0,0,4,0,21
+B_inconnue_floodicmp,RandomForest,1.0,1.0,1.0,0,4,0,25
+B_inconnue_floodicmp,IsolationForest,0.0,0.0,0.0,0,4,25,25
+B_inconnue_floodicmp,Autoencodeur,1.0,1.0,1.0,0,4,0,25
+B_inconnue_floodsyn,RandomForest,1.0,1.0,1.0,0,4,0,24
+B_inconnue_floodsyn,IsolationForest,0.0,0.0,0.0,0,4,24,24
+B_inconnue_floodsyn,Autoencodeur,1.0,1.0,1.0,0,4,0,24
+B_inconnue_floodudp,RandomForest,1.0,1.0,1.0,0,4,0,24
+B_inconnue_floodudp,IsolationForest,0.0,0.0,0.0,0,4,24,24
+B_inconnue_floodudp,Autoencodeur,1.0,1.0,1.0,0,4,0,24
